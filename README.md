@@ -32,15 +32,16 @@
 ---
 
 ## 📷 UI & Architecture Snapshots
-- ![CI/CD Pipeline](#)
-- ![ArgoCD Setup](#)
-- ![EKS Cluster Diagram](#)
+<!-- Replace these links with your actual GitHub image links -->
+- ![CI/CD Pipeline](https://raw.githubusercontent.com/tousifzzaman/your-repo/main/assets/cicd.png)
+- ![ArgoCD Setup](https://raw.githubusercontent.com/tousifzzaman/your-repo/main/assets/argocd.png)
+- ![EKS Cluster Diagram](https://raw.githubusercontent.com/tousifzzaman/your-repo/main/assets/eks-diagram.png)
 
 ---
 
 ## 🧭 How to Use This Repository
 - This repo is structured for **learning** and **real-world practice**
-- Follow the **README.md** sections below to:
+- Follow the sections below to:
   - Set up Jenkins master & agent
   - Deploy EKS with eksctl and kubectl
   - Configure ArgoCD and Helm Charts
@@ -52,16 +53,16 @@
 
 | Tool                | Installation Guide                                       |
 |---------------------|-----------------------------------------------------------|
-| Jenkins Master      | [Install Jenkins](#Jenkins)                              |
-| EKS & eksctl        | [Install eksctl](#EKS)                                   |
-| ArgoCD              | [Install ArgoCD](#Argo)                                  |
-| Jenkins Worker Node | [Setup Worker Node](#Jenkins-worker)                    |
-| OWASP Dependency    | [Install OWASP](#Owasp)                                  |
-| SonarQube           | [Install SonarQube](#Sonar)                              |
-| Trivy Scanner       | [Install Trivy](#Trivy)                                  |
-| Monitoring Stack    | [Prometheus & Grafana](#Monitor)                         |
-| Mail Notifications  | [Email Setup](#Mail)                                     |
-| Clean Up            | [Delete Cluster](#Clean)                                 |
+| Jenkins Master      | [Install Jenkins](#-tool-installation)                  |
+| EKS & eksctl        | [Install eksctl](#-tool-installation)                   |
+| ArgoCD              | [Install ArgoCD](#-tool-installation)                  |
+| Jenkins Worker Node | [Setup Worker Node](#-tool-installation)              |
+| OWASP Dependency    | [Install OWASP](#-tool-installation)                   |
+| SonarQube           | [Install SonarQube](#-tool-installation)               |
+| Trivy Scanner       | [Install Trivy](#-tool-installation)                   |
+| Monitoring Stack    | [Prometheus & Grafana](#-tool-installation)            |
+| Mail Notifications  | [Email Setup](#-tool-installation)                    |
+| Clean Up            | [Delete Cluster](#clean-up)                             |
 
 ---
 
@@ -92,4 +93,10 @@ Once all configurations are complete:
 
 ---
 
-🛠 **Ready to Deploy?** Jump into the setup instructions starting from [here](#Jenkins) →
+🛠 **Ready to Deploy?** Start by setting up the environment and tools from the [Tool Installation](#-tool-installation) section above →
+
+---
+
+## 📄 License
+This project is licensed under the [MIT License](./LICENSE).
+
